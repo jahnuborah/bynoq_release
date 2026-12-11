@@ -1,14 +1,14 @@
 {
-  "latest_version": "7.42.1",
-  "build_number": 42,
+  "latest_version": "7.43.1",
+  "build_number": 43,
   "min_supported_build": 37,
   "force_update": true,
 
   "apk_url": "https://github.com/jahnuborah/bynoq_release/releases/latest/download/Bynoq.apk",
   "windows_exe_url": "https://github.com/jahnuborah/bynoq_release/releases/latest/download/Bynoq.exe",
 
-  "apk_sha256": "108097e92464ec6340452cae5c4f8fc3f33ffb7d485c9e778cb43f8dce65d7b3",
-  "sha256": "108097e92464ec6340452cae5c4f8fc3f33ffb7d485c9e778cb43f8dce65d7b3",
-  "windows_sha256": "718e7ece5e07798f2921277cdd2090a828f762c69914e1acd57b1cb701295230"
+  "apk_sha256": "c93c1351a98adff679b3bb695d64fd808e0e1a28441a45e3d01538cb4dde1165",
+  "sha256": "c93c1351a98adff679b3bb695d64fd808e0e1a28441a45e3d01538cb4dde1165",
+  "windows_sha256": "44875798c807eae4966ed85abd821e6ca6645435e35c670fc31a97c545e6c83f"
 }
 
